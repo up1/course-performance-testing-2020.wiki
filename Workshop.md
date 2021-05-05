@@ -68,3 +68,7 @@ response
 
 ## Frontend
 http://139.59.100.181:5000/
+
+## Monitoring System
+* Frontend
+* Backend
