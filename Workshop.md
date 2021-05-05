@@ -76,3 +76,10 @@ http://139.59.100.181:5000/
 Login
 * user=admin
 * password=admin
+
+## Monitoring Testing with InfluxDB
+
+* Server=http://188.166.238.151:8086
+* Database=testing
+* User=my-user
+* Password=my-password
