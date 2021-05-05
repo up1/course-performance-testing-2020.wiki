@@ -72,3 +72,7 @@ http://139.59.100.181:5000/
 ## Monitoring System
 * [Frontend](http://188.166.238.151:3000/)
 * [Backend](http://188.166.238.151:3000/)
+
+Login
+* user=admin
+* password=admin
