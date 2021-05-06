@@ -66,6 +66,11 @@ response
 }
 ```
 
+## JMeter read data from Environment variable
+```
+${__BeanShell( System.getenv("SERVER") )}
+```
+
 ## Frontend
 http://139.59.100.181:5000/
 
